@@ -1,5 +1,3 @@
-
-
 ## Download e Instalação do Wallet
 
 O wallet é o aplicativo de suporte ao usuário para autenticação usando o ChainID.
